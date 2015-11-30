@@ -1,1 +1,3 @@
-Welcome to the polyv-android-sdk-demo wiki!
+###欢迎来到Polyv-android-sdk-demo 的Wiki
+###如果本内容与代码不符，已代码为准
+###如果发现内容不符，请好心的提醒我们，我们将马上修改，谢谢
