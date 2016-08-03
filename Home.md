@@ -1,6 +1,6 @@
 #SDK更新说明
 
-## 2016-7-26
+## 2016-7-26 polyv-android-sdk v1.0.27
 ### 新增功能
 * 增加对x86_64的支持。
 * 增加Android6 的动态权限功能。功能在NewTestActivity类中。
@@ -40,7 +40,7 @@
 ### 更新jar包
 * jikmediaplayer.jar
 
-## 2016-6-24
+## 2016-6-24 polyv-android-sdk v1.0.26
 ### 新增功能
 * 增加logo功能
 * 增加预览图功能
