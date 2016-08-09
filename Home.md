@@ -40,6 +40,9 @@
 ### 更新jar包
 * jikmediaplayer.jar
 
+### 更新so包
+* 所有so文件
+
 ## 2016-6-24 polyv-android-sdk v1.0.26
 ### 新增功能
 * 增加logo功能
