@@ -1,5 +1,44 @@
 #SDK更新说明
 
+## 2016-9-9 polyv-android-sdk v1.0.28
+### 新增功能
+* 增加弹幕功能。演示按钮在视频控制栏中。
+  * 需要在application中配置``` android:hardwareAccelerated="true"```。
+* 增加网络截图功能。演示按钮在视频控制栏中。
+* 增加VideoViewContainer，用于处理视频外的点击事件。在video_small2.xml中使用。
+  * 视频外是指播放器和视频之间产生的空白区域，当视频的呈现小于播放器大小就会产生。
+* 增加Android6.0倍速功能演示。演示按钮在视频控制栏中。
+  * 需要android6.0系统才能看到。
+* 增加自动续播的功能。IJKVideoView.setAutoContinue(boolean isAutoContinue) 默认为false不开启。
+
+### 新增接口
+* PolyvSDKClient 增加 setConfig(String userid, String secretkey, String readtoken, String writetoken) 多态接口，为了支持自定义加密传输。
+* IJKVideoView 增加 setVid(String videoId, boolean isMustFromLocal) 多态接口，指定视频是否必须从本地加载。默认值为false。
+* IJKVideoView 增加 setVid(String videoId, int bitRate, boolean isMustFromLocal) 多态接口，指定视频是否必须从本地加载。默认值为false。
+
+### 功能完善&bug修复
+* 增加下载的通知栏并且可以在后台持续下载。
+* 增加上传的通知栏并且可以在后台持续上传。
+* 添加横屏下全屏播放隐藏状态栏。
+* 下载按钮的点击事件中添加是否有写入SD卡权限判断。
+* 修改MyApplication.initPolyvCilent 的 PolyvDevMountInfo.OnLoadCallback.callback 创建文件夹逻辑。
+  * 重要：请更新，外部SD卡某些时候会被锁住，导致创建文件夹失败。
+* 增加Android6.0 WRITE_SETTINGS 权限的请求逻辑。示例在NewTestActivity类中。
+* IjkVideoActicity 的 videoView.setOnVideoPlayErrorLisener 增加错误类型提示。
+* IjkVideoActicity 的 videoView.setOnErrorListener 增加错误处理演示。
+* 增加和完善注释
+
+### 更新jar包
+* android-support-v4.jar
+
+### 删除jar包
+* blockupload1.0.jar
+
+### 更新so包
+* libpolyvModule.so
+
+API文档请看[v1.0.28 API](http://demo.polyv.net/polyv/android/sdk/1.0.28/api/index.html)
+
 ## 2016-7-26 polyv-android-sdk v1.0.27
 ### 新增功能
 * 增加对x86_64的支持。
@@ -42,6 +81,8 @@
 
 ### 更新so包
 * 所有so文件
+
+API文档请看[v1.0.27 API](http://demo.polyv.net/polyv/android/sdk/1.0.27/api/index.html)
 
 ## 2016-6-24 polyv-android-sdk v1.0.26
 ### 新增功能
