@@ -1,5 +1,29 @@
 #SDK更新说明
 
+## 2016-10-18 polyv-android-sdk v1.0.29
+### 新增接口
+* IJKVideoView 增加 switchLevel(int bitRate, boolean isMustFromLocal)多态接口，指定视频是否必须从本地加载。默认值为false。
+* IJKVideoView 增加 isPreparedState()，当前是否在准备中。
+* IJKVideoView 增加 isPlayState()，当前是否在播放中。
+* IJKVideoView 增加 isPausState()，当前是否在暂停中。
+* IJKVideoView 增加 isBufferState()，当前是否在缓冲中。
+* IJKVideoView 增加 isPlayStageMain()，是否是播放主视频阶段。因为视频可以有片头视频，片头广告视频，主视频，片尾广告视频，不同播放阶段。
+
+### 功能完善&bug修复
+* 切换码率增加自动码率支持。
+* 修改视频进度保存和切换不正确的问题。
+* 修改下载支持同时下载和保存多个清晰度的视频。
+* 下载错误回调中增加内存不足的错误类型。
+* 完善demo中播放视频预览图功能。
+* 修改demo中右滑操作进度会直接到结束位置的bug。
+* 在demo中增加锁频后视频暂停，不播放的逻辑，通过Activity事件来完成。
+* 修改demo中广告倒计时没有被销毁导致崩溃的问题。
+
+### 更新so包
+* libpolyvModule.so
+
+API文档请看[v1.0.29 API](http://demo.polyv.net/polyv/android/sdk/1.0.29/api/index.html)
+
 ## 2016-9-9 polyv-android-sdk v1.0.28
 ### 新增功能
 * 增加弹幕功能。演示按钮在视频控制栏中。
