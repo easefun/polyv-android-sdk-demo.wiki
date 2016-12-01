@@ -1,5 +1,13 @@
 #SDK更新说明
 
+## 2016-12-1 polyv-android-sdk v1.0.30
+### 功能完善&bug修复
+* 修复如果SDK外部改变了访问https的规则，SDK中会出现javax.net.ssl.SSLPeerUnverifiedException: Cannot verify hostname 异常的问题。
+* 修复问答中有英文逗号,英文分号; 读取信息错误导致崩溃的问题。
+* 修改下载的视频，视频信息保存成文件，并增加一个错误返回类型。
+* 修改下载中开始暂停放入线程中调用，避免ANR的问题。
+* 修改demo中语音问答的定时关闭逻辑为播放完成后定时关闭。
+
 ## 2016-10-18 polyv-android-sdk v1.0.29
 ### 新增接口
 * IJKVideoView 增加 switchLevel(int bitRate, boolean isMustFromLocal)多态接口，指定视频是否必须从本地加载。默认值为false。
