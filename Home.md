@@ -8,6 +8,8 @@
 * 修改下载中开始暂停放入线程中调用，避免ANR的问题。
 * 修改demo中语音问答的定时关闭逻辑为播放完成后定时关闭。
 
+API文档请看[v1.0.30 API](http://demo.polyv.net/polyv/android/sdk/1.0.30/api/index.html)
+
 ## 2016-10-18 polyv-android-sdk v1.0.29
 ### 新增接口
 * IJKVideoView 增加 switchLevel(int bitRate, boolean isMustFromLocal)多态接口，指定视频是否必须从本地加载。默认值为false。
