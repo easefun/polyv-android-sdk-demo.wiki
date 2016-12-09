@@ -1,5 +1,18 @@
 #SDK更新说明
 
+## 2016-12-9 polyv-android-sdk v1.0.31
+### 功能完善&bug修复
+* 播放视频和下载视频增加对https的支持，请看[支持原因](https://github.com/easefun/polyv-ios-sdk/wiki/https%E6%94%AF%E6%8C%81%E7%9A%84%E7%9B%B8%E5%85%B3%E4%BA%8B%E9%A1%B9)
+* 修改demo中问答答案如果有图片会报错的问题
+
+### 更新so包
+* libijkffmpeg.so
+* libijkplayer.so
+* libijksdl.so
+* libpolyvModule.so
+
+API文档请看[v1.0.31 API](http://demo.polyv.net/polyv/android/sdk/1.0.31/api/index.html)
+
 ## 2016-12-1 polyv-android-sdk v1.0.30
 ### 功能完善&bug修复
 * 修复如果SDK外部改变了访问https的规则，SDK中会出现javax.net.ssl.SSLPeerUnverifiedException: Cannot verify hostname 异常的问题。
