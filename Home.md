@@ -1,5 +1,59 @@
 #SDK更新说明
 
+## 2017-2-28 polyv-android-sdk v1.0.33
+### 新增接口
+* PolyvSDKClient 增加 setConfig(String config, String aeskey, String iv, Context context) 多态接口。当so库加载失败时，使用relinker二次加载so库。
+* PolyvSDKClient 增加 setConfig(String userid, String secretkey, String readtoken, String writetoken, Context context) 多态接口。当so库加载失败时，使用relinker二次加载so库。
+
+### 新增功能
+* 增加relinker二次加载so库的功能
+* 增加支持android6.0以下也可以使用倍速功能，`IjkVideoView`的`setSpeed(float speed)`方法
+
+### 升级功能
+* 升级DNS调度功能。解决DNS错误，不能播放和下载视频的问题。
+
+### 功能完善&bug修复
+* 修复IjkVideoView.setVideoLayout中一个可能会引发空对象异常的问题。
+* 修复播放竖屏录制的视频，视频被拉升没有正确缩放的问题。
+* 修复demo中播放器控制栏可选择码率显示错误的问题
+* 优化demo中上传相关的代码。
+
+### 升级jar包
+* bugly\_1.2.9_release.jar -> bugly_crash_release.jar
+* jikmediaplayer.jar
+
+### 删除jar包
+* httpclient19.jar
+* httpcore19.jar
+* commons-codec-19.jar
+
+### 新增jar包
+* org.apache.http.legacy.jar `上传功能使用`
+* master-flame-danmaku.jar `弹幕功能使用`
+
+### 升级so库
+* libijkffmpeg.so
+* libijkplayer.so
+* libijksdl.so
+
+API文档请看[v1.0.33 API](http://demo.polyv.net/polyv/android/sdk/1.0.33/api/index.html)
+
+## 2017-1-9 polyv-android-sdk v1.0.32
+### 更新接口
+* 为`SDKUtil`新增别名类`PolyvSDKUtil`
+* 为`Video`新增别名类`PolyvVideoVO`
+* 为`ADMatter`新增别名类`PolyvADMatterVO`
+* 为`QuestionVO`新增别名类`PolyvQuestionVO`
+
+### 新增功能
+* 增加DNS调度功能。解决DNS错误，不能播放和下载视频的问题。
+
+### 功能完善&bug修复
+* 修改提示"加载视频失败，请重试"后，还能继续播放视频的问题。
+* 更改demo中下载和上传通知栏类所引用的包。
+
+API文档请看[v1.0.32 API](http://demo.polyv.net/polyv/android/sdk/1.0.32/api/index.html)
+
 ## 2016-12-9 polyv-android-sdk v1.0.31
 ### 功能完善&bug修复
 * 播放视频和下载视频增加对https的支持，请看[支持原因](https://github.com/easefun/polyv-ios-sdk/wiki/https%E6%94%AF%E6%8C%81%E7%9A%84%E7%9B%B8%E5%85%B3%E4%BA%8B%E9%A1%B9)
