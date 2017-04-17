@@ -1,6 +1,14 @@
-#SDK更新说明
+# SDK更新说明
 
 ## 2017-4-17 polyv-android-sdk v1.0.34
+### 新增接口
+* 增加视频进度工具类获取保存的视频进度信息。PolyvVideoProgressDatabaseUtil。
+* IjkVideoView增加 `setViewLogParam1(String)` `setViewLogParam2(String)` `setViewLogParam3(String)` `setViewLogParam4(String)` `setViewLogParam5(String)`方法，用于发送view log 携带的参数。
+
+### 修改接口
+* IjkVideoView修改切换视频码率`switchLevel`增加返回值。
+* 重命名一些类，不替换不影响功能正常运行。
+
 ### 功能完善&bug修复
 * 升级DNS调度功能。解决DNS错误，不能播放和下载视频的问题。
 * 修改手势触发限制，在一种手势触发完成前不会触发其他手势。
