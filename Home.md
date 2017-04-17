@@ -1,5 +1,25 @@
 #SDK更新说明
 
+## 2017-4-17 polyv-android-sdk v1.0.34
+### 功能完善&bug修复
+* 升级DNS调度功能。解决DNS错误，不能播放和下载视频的问题。
+* 修改手势触发限制，在一种手势触发完成前不会触发其他手势。
+* 下载增加读写SD卡权限判断，并增加一个错误类型。可在PolyvDownloadListAdapter类中查看。
+* 完善网络截图功能，添加了一个截图失败的类型，参考MediaController。
+* 修复demo中，在播放器界面切换到其他视频，缩略图还是第一个视频的问题。
+* 修复demo中如果播放视频是马上播放，在播放过程中暂停，然后home键出去，再回来视频没有暂停的问题。
+
+### 升级jar包
+* master-flame-danmaku.jar
+* polyvSDK1.0.33.jar -> polyvSDK1.0.34.jar
+
+### 新增jar包
+* alicloud-android-sdk-httpdns-1.1.0.jar
+* alicloud-android-utils-1.0.2.jar
+* utdid4all-1.1.5.3_proguard.jar
+
+API文档请看[v1.0.34 API](http://demo.polyv.net/polyv/android/sdk/1.0.34/api/index.html)
+
 ## 2017-2-28 polyv-android-sdk v1.0.33
 ### 新增接口
 * PolyvSDKClient 增加 setConfig(String config, String aeskey, String iv, Context context) 多态接口。当so库加载失败时，使用relinker二次加载so库。
@@ -191,10 +211,10 @@ API文档请看[v1.0.27 API](http://demo.polyv.net/polyv/android/sdk/1.0.27/api/
 * 增加预览图功能
 * 增加问答功能
 * 增加片头功能
-  	只支持视频片头，支持的视频类型：*.flv;*.mp4
+   只支持视频片头，支持的视频类型：*.flv;*.mp4
 * 增加广告功能
-  	片头和片尾广告支持视频类型和图片类型，支持的视频类型：*.flv;*.mp4	支持的图片类型：*.jpg;*.png;*.gif
-  	暂停广告只支持图片类型，并且只能显示一张图片，支持的图片类型：*.jpg;*.png;*.gif
+   片头和片尾广告支持视频类型和图片类型，支持的视频类型：*.flv;*.mp4	支持的图片类型：*.jpg;*.png;*.gif
+   	暂停广告只支持图片类型，并且只能显示一张图片，支持的图片类型：*.jpg;*.png;*.gif
 * 增加字幕功能
 * 增加手势功能
 * 增加获取观看时长和停留时长的功能
@@ -207,16 +227,16 @@ API文档请看[v1.0.27 API](http://demo.polyv.net/polyv/android/sdk/1.0.27/api/
 * 优化了视频播放逻辑，增加了视频播放稳定性，解决几个libpolyvModule.so JNI 中导致崩溃的问题 (SDK内部)
 * 优化切换视频逻辑 (SDK内部)
 * 完善下载功能和界面功能
-  	多线程断点续传
-  	增加屏蔽扫描文件.nomedia创建
-  	增加下载问答，语音问答不下载，问答中的图片不下载
-  	增加下载字幕和缩略图，失败不影响视频下载
+   多线程断点续传
+   	增加屏蔽扫描文件.nomedia创建
+   	增加下载问答，语音问答不下载，问答中的图片不下载
+   	增加下载字幕和缩略图，失败不影响视频下载
 * 完善上传功能和界面功能
-  	单线程断点续传
-  	可同时上传多个文件
-  	提供暂停开始功能
-  	提供错误回调监听
-  	支持上传多种类型视频文件，支持视频类型：*.avi;*.f4v;*.mpg;*.mp4;*.flv;*.wmv;*.mov;*.3gp;*.rmvb;*.mkv;*.asf;*.264;*.ts;*.mts;*.dat;*.vob;*.mp3;*.wav;*.m4v;*.webm
+   单线程断点续传
+   	可同时上传多个文件
+   	提供暂停开始功能
+   	提供错误回调监听
+   	支持上传多种类型视频文件，支持视频类型：*.avi;*.f4v;*.mpg;*.mp4;*.flv;*.wmv;*.mov;*.3gp;*.rmvb;*.mkv;*.asf;*.264;*.ts;*.mts;*.dat;*.vob;*.mp3;*.wav;*.m4v;*.webm
 * videojson缓存到数据库1小时 (SDK内部)
 * 视频播放之前验证是否设置SDK加密串 (SDK内部)
 * 视频播放和下载验证是否是当前用户视频 (SDK内部)
