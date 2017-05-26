@@ -1,5 +1,15 @@
 # SDK更新说明
 
+## 2017-5-26 polyv-android-sdk v1.0.35
+### 功能完善&bug修复
+* 修改关闭问答不加载问答数据（以前是关闭问答会加载问答数据，只是不弹出问答）。
+* 播放视频增加一个http请求，解决播放视频有些时候https无法验证，或者手机时间错误导致无法播放视频的问题。
+
+### 升级jar包
+* polyvSDK1.0.34.jar -> polyvSDK1.0.35.jar
+
+API文档请看[v1.0.35 API](http://demo.polyv.net/polyv/android/sdk/1.0.35/api/index.html)
+
 ## 2017-4-17 polyv-android-sdk v1.0.34
 ### 新增接口
 * 增加视频进度工具类获取保存的视频进度信息。PolyvVideoProgressDatabaseUtil。
